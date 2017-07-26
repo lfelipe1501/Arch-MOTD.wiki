@@ -1,5 +1,5 @@
 ## Archlinux MOTD
-![Archlinux-MOTD](./Captures/Arch-MOTD.png)
+![Archlinux-MOTD](https://raw.githubusercontent.com/lfelipe1501/Arch-MOTD/master/Captures/Arch-MOTD.png)
 
 ## Archlinux Rpi MOTD
-![Archlinux-MOTD-pi](./Captures/RPI-MOTD.png)
+![Archlinux-MOTD-pi](https://raw.githubusercontent.com/lfelipe1501/Arch-MOTD/master/Captures/RPI-MOTD.png)
