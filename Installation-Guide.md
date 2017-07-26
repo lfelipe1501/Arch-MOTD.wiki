@@ -1,6 +1,7 @@
 # Installation Guide
 
 1. Check out a clone of this repo to a location of your choice, such as:
+
 `git clone https://github.com/lfelipe1501/Arch-MOTD.git`
 
 2. To install and use the MOTD you need to follow the following steps:
