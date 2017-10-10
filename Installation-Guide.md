@@ -28,11 +28,11 @@ Now you need modify and add lines on this files of system with the changes perfo
 
 - You must **move** and **DELETE** the following line from the **system-login** file, located on the route **/etc/pam.d/**
 
-![Remove Line](https://www.lfsystems.xyz/img/motd/remove.png)
+![Remove Line](https://www.lfsystems.com.co/img/motd/remove.png)
 
 You should now place the deleted line in the *sshd* configuration file and add another line for the run the .sh on the same path as the previous file in this way:
 
-![Remove Line](https://www.lfsystems.xyz/img/motd/add.png)
+![Remove Line](https://www.lfsystems.com.co/img/motd/add.png)
 
 If you follow at the foot of the letter these steps you will have a wonderful MOTD when logging into your ArchLinux system from ssh. 
 
