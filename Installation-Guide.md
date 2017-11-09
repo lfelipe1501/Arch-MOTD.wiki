@@ -7,8 +7,8 @@
 2. To install and use the MOTD you need to follow the following steps:
 
 Locate and select the file corresponding to your Arch version:
-- `update_motd.sh` :arrow_right: Use it for desktop or laptop Archlinux Version
-- `update_motd-pi.sh` :arrow_right: Use it for ARM devices Archlinux Version
+- `update_motd.sh`       :arrow_right:  Use it for desktop or laptop Archlinux Version
+- `update_motd-pi.sh`  :arrow_right:  Use it for ARM devices Archlinux Version
 
 Then copy the file and add the necessary permissions in the path */usr/bin* doing the following command:
 
